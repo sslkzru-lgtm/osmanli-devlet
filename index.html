@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Османская империя: История и Наследие</title>
+    <style>
+        /* Основные стили для экрана */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #8b0000, #4a0000);
+            color: #f9e49c;
+            text-align: center;
+            padding: 2rem 1rem;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        h1 {
+            font-size: 2.8rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        nav {
+            background-color: #333;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 1rem;
+        }
+        nav li {
+            margin: 0 15px;
+        }
+        nav a {
+            color: #f9e49c;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+        nav a:hover {
+            background-color: #8b0000;
+        }
+        section {
+            padding: 2.5rem 10%;
+            margin-bottom: 2rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .image-container {
+            display: flex;
+            justify-content: center;
+            margin: 1.5rem 0;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        h2 {
+            color: #8b0000;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #f9e49c;
+            padding-bottom: 0.5rem;
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: #333;
+            color: #f9e49c;
+            font-size: 0.9rem;
+        }
+        .sources {
+            font-size: 0.85rem;
+            color: #666;
+            margin-top: 1rem;
+            font-style: italic;
+        }
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            section {
+                padding: 1.5rem 5%;
+            }
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+
+        /* Стили для печати */
+        @media print {
+            @page {
+                size: A4;
+                margin: 20mm;
+            }
+            body {
+                background: white !important;
+                color: black !important;
+                width: auto;
+                min-height: auto;
+                margin: 0;
+                padding: 0;
+                font-size: 12pt;
+            }
+            nav, footer {
+                display: none !important;
+            }
+            header {
+                background: white !important;
+                color: black !important;
+                text-shadow: none !important;
+                box-shadow: none !important;
+                padding: 0 0 20mm 0;
+                text-align: center;
+                break-after: page;
+            }
+            h1 {
+                color: black !important;
+                text-shadow: none !important;
+                font-size: 24pt;
+            }
+            section {
+                padding: 0 !important;
+                margin: 0 !important;
+                box-shadow: none !important;
+                background: white !important;
+                border-radius: 0 !important;
+                page-break-before: always;
+                break-before: page;
+            }
+            section:first-of-type {
+                page-break-before: avoid;
+                break-before: avoid;
+            }
+            h2 {
+                color: black !important;
+                border-bottom: 1pt solid #333 !important;
+                font-size: 18pt;
+                page-break-after: avoid;
+            }
+            p {
+                font-size: 12pt;
+                line-height: 1.5;
+            }
+            .image-container {
+                margin: 15mm 0;
+            }
+            img {
+                max-width: 100% !important;
+                height: auto !important;
+                border-radius: 0 !important;
+                box-shadow: none !important;
+                page-break-inside: avoid;
+            }
+            .sources {
+                color: black !important;
+                font-size: 10pt !important;
+                margin-top: 10mm !important;
+            }
+            /* Предотвращение разрыва внутри абзацев */
+            p {
+                orphans: 3;
+                widows: 3;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Османская империя</h1>
+        <p>Великая держава, просуществовавшая более 600 лет (1299-1922)</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#history">История</a></li>
+            <li><a href="#culture">Культура</a></li>
+            <li><a href="#legacy">Наследие</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="history">
+            <h2>Исторический путь</h2>
+            <p>Османская империя, основанная Османом I в конце XIII века, стала одной из самых могущественных держав в истории. Расцвет империи пришелся на период правления Сулеймана Великолепного (1520-1566), когда её территории простирались от Венгрии до Персии.</p>
+            <div class="image-container">
+                <img src="https://www.mkoc.net/imgs/950x534x2/osmanli-devleti-9990284711_3.jpg" 
+                     alt="Карта расширения Османской империи">
+            </div>
+            <p>Империя просуществовала до 1922 года, когда после Первой мировой войны была преобразована в Турецкую Республику под руководством Мустафы Кемаля Ататюрка.</p>
+        </section>
+
+        <section id="culture">
+            <h2>Культурное наследие</h2>
+            <p>Османы создали уникальную культуру, объединившую элементы турецких, персидских, арабских и византийских традиций. Особенно ярко это проявилось в архитектуре, где выделялись работы великого зодчего Синана.</p>
+            <div class="image-container">
+                <img src="https://im.haberturk.com/l/2022/07/15/ver1678794395/3477731/jpg/960x540" 
+                     alt="Архитектурные шедевры Османской эпохи">
+            </div>
+            <p>В империи развивались литература, живопись, музыка и ремесла. Османские миниатюры, каллиграфия и изделия из изникской керамики до сих пор считаются образцами высокого искусства.</p>
+        </section>
+
+        <section id="legacy">
+            <h2>Историческое значение</h2>
+            <p>Наследие Османской империи продолжает влиять на современный мир. Она оставила после себя не только архитектурные памятники, но и правовые традиции, кулинарные обычаи и систему управления многонациональным государством.</p>
+            <div class="image-container">
+                <img src="https://ilkha.com/img/NewsGallery/2023/9/1/348064/FeaturedImage/261275c6-af73-4e6b-843e-2b969bab5eaa.webp" 
+                     alt="Современное отражение османского наследия">
+            </div>
+            <p>Сегодня многие страны Балкан, Ближнего Востока и Северной Африки сохранили культурные, лингвистические и социальные черты, унаследованные от Османской эпохи.</p>
+            <div class="sources">
+                Источники изображений:<br>
+                1. www.mkoc.net<br>
+                2. haberturk.com<br>
+                3. ilkha.com
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Школьный проект по истории. Автор: [Ваше имя], [Класс]</p>
+        <p>Подготовлено в 2026 году</p>
+    </footer>
+</body>
+</html>
